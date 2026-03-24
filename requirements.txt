@@ -1,0 +1,11 @@
+# Recommended base interpreter for local TensorFlow compatibility: Python 3.11
+ipykernel
+notebook
+ipython
+numpy
+pandas
+matplotlib
+scikit-learn
+tqdm
+tensorflow>=2.16,<2.20
+openpyxl
