@@ -1,0 +1,41 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.python-version
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Project data and generated outputs
+*.xlsx
+*.Zone.Identifier
+
+# Keep the seed notebook in git, but ignore downloaded/generated artifacts.
+initial-Data/*
+!initial-Data/MEDS_recommendations_Movielens_100K__noviz_202425.ipynb
+initial-Data/MEDS_EX2_Audiovisual_Recommender.pdf
